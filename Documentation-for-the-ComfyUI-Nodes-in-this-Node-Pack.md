@@ -16,4 +16,10 @@ Node3: IndoorBackgrounds
 
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/35bf977c-beb3-4964-94bf-06a31ba749d1)
 
-This node helps to create a text prompt describing the background of an image. It provides options to select from to piece together the text. There are some special options available. For each characteristic you can select "Random" or "None" - no prizes to guess what these options mean. The seed also plays a role in how this node works. If you fix the seed, then the generated prompt can be re-used over and over again. If you select random or incremental seed, then new text is generated each time you queue the prompt. If you fix the seed on 999, it ensures the whole text is blank. There is also a pre-text and a post_text which allows you to add your own custom text before or after the generated text.
+This node helps to create a text prompt describing the background of an image. The options available centre around indoor images. It provides options to select from to piece together the text. There are some special options available. For each characteristic you can select "Random" or "None" - no prizes to guess what these options mean. The seed also plays a role in how this node works. If you fix the seed, then the generated prompt can be re-used over and over again. If you select random or incremental seed, then new text is generated each time you queue the prompt. If you fix the seed on 999, it ensures the whole text is blank. There is also a pre-text and a post_text which allows you to add your own custom text before or after the generated text.
+
+Node4: LandscapeBackgrounds
+
+![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/2be3c688-0f52-4fc0-90ec-27c7ee016b69)
+
+This node works in the same way as Node3 just for outdoor images.
