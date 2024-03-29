@@ -73,3 +73,9 @@ I appreciate the screenshot will be difficult to read due to the size of the wor
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/6f2722f4-8a11-480c-b13c-33b1e98a7ee3)
 
 This node allows you to use the Comfyroll Overlay Text node in an extended fashion. With the exising node. You can't print on multiple lines and there is no word wrap feature. I have added this all be it with quite a few nodes as per the screenshot. To use this word wrap feature you have the ability to define how many characters of text as a maximum will fit on one line. This assumes each character has the same width (which is a simplification I know but easier to program :-)) Each line truncates at the end of the last full word that fits on the line in questions. I allowed for 7 lines in the node. 
+
+Node12: AspectRatioCondition
+
+This node is a simple check if the image aspect ratio is within a certain tolerance and only if this is the case will the image pass to the next step in the workflow. If it is not the workflow will abort and an error message will be generated.
+
+![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/31aed7e3-02ec-4152-9af2-22f8943ab2ff)
