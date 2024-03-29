@@ -46,7 +46,9 @@ Node 8: seveninabox
 
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/a7bfb5c4-319b-4dd0-bea1-698461f62209)
 
-This node reads saved settings for steps, cfg, sampler, scheduler for a given model and passes them on for use in the workflow. The settings are saved in the node code and can be adjusted by the user based on their settings. My settings are:
+This node reads saved settings for steps, cfg, sampler, scheduler for a given model and passes them on for use in the workflow. The settings are saved in the file "model_data.py" in the folder "model_settings". This file can be updated individually by the user based on their settings. (...ComfyUI_MokkaBoss1\model_settings\model_data.py")
+
+My settings are:
 
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/b74dd592-5f8e-4dc4-820d-5a37184899bf)
 
