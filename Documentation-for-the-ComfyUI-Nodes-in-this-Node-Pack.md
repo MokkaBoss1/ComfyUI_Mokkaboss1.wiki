@@ -50,4 +50,4 @@ This node reads saved settings for steps, cfg, sampler, scheduler for a given mo
 
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/b74dd592-5f8e-4dc4-820d-5a37184899bf)
 
-
+I have found this is a real time saver when changing models I don't need to refer back to the optimal settings for each model as they are automatically selected.
