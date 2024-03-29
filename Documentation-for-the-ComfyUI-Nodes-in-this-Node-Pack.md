@@ -29,3 +29,9 @@ Node5: NatureColours
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/1ac8b20c-416c-4076-98c4-3c1ed2f39bbc)
 
 This node provides the hex colour code for colours that are commonly present in nature.
+
+Node 6: UrbanColours
+
+![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/505c2613-0a8d-452a-9fad-236e7830e2c9)
+
+This node works in the same way to Node 5 but with colours found in man made environments
