@@ -51,3 +51,9 @@ This node reads saved settings for steps, cfg, sampler, scheduler for a given mo
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/b74dd592-5f8e-4dc4-820d-5a37184899bf)
 
 I have found this is a real time saver when changing models I don't need to refer back to the optimal settings for each model as they are automatically selected.
+
+Node 9: X_In_a_Dress
+
+![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/c7af15be-d1a6-4548-8178-4119cda35a40)
+
+This node works in the same manner to nodes 3 and 4 but has the focus on the subject. The options provided allow for fashion choices around 'female' clothing.
