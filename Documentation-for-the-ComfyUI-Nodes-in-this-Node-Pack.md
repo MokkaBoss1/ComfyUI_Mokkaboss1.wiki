@@ -35,3 +35,9 @@ Node 6: UrbanColours
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/505c2613-0a8d-452a-9fad-236e7830e2c9)
 
 This node works in the same way to Node 5 but with colours found in man made environments
+
+Node 7:OptimalCrop
+
+![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/4831c456-8ef1-41d8-9195-b12ff4e3b44a)
+
+This node supports to calculate the maximum image size for the purpose of cropping that fits into another image whilst adhering to the target aspect ratio. In the example shown I have a 4K desktop background image (3840x2194) and want to crop it to ratio of 3/4 (0.75)
