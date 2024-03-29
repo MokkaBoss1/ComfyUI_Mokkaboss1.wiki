@@ -23,3 +23,9 @@ Node4: LandscapeBackgrounds
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/2be3c688-0f52-4fc0-90ec-27c7ee016b69)
 
 This node works in the same way as Node3 just for outdoor images.
+
+Node5: NatureColours
+
+![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/1ac8b20c-416c-4076-98c4-3c1ed2f39bbc)
+
+This node provides the hex colour code for colours that are commonly present in nature.
