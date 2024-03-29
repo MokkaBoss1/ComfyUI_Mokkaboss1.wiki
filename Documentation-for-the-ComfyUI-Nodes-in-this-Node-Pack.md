@@ -1,6 +1,6 @@
 Welcome to the ComfyUI-Mokkaboss1 wiki!
 
-Node1: DoubleTextEncode
+Node1: DoubleTextEncode (Workflow available in the workflow folder)
 
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/e1eed3a2-dcc4-4a74-8c16-0f2d19c6680d)
 
@@ -36,7 +36,7 @@ Node 6: UrbanColours
 
 This node works in the same way to Node 5 but with colours found in man made environments
 
-Node 7:OptimalCrop
+Node 7:OptimalCrop (Workflow available in the workflow folder)
 
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/8777c63c-ebeb-485e-91e9-2157f442035e)
 
@@ -64,7 +64,7 @@ Node 10: X_In_a_Suit
 
 This node works in the same manner to nodes 3,4 and 9 and helps to generate text for fashion choices around 'male' clothing.
 
-Node 11: WrapText
+Node 11: WrapText (Workflow available in the workflow folder)
 
 I appreciate the screenshot will be difficult to read due to the size of the workflow. I have included it in the workflow folder
 
