@@ -57,3 +57,9 @@ Node 9: X_In_a_Dress
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/c7af15be-d1a6-4548-8178-4119cda35a40)
 
 This node works in the same manner to nodes 3 and 4 but has the focus on the subject. The options provided allow for fashion choices around 'female' clothing.
+
+Node 10: X_In_a_Suit
+
+![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/2eeeed99-7581-4a56-a9d7-a097ed111188)
+
+This node works in the same manner to nodes 3,4 and 9 and helps to generate text for fashion choices around 'male' clothing.
