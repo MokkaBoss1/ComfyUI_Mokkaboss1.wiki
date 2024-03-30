@@ -79,3 +79,9 @@ Node12: AspectRatioCondition
 This node is a simple check if the image aspect ratio is within a certain tolerance and only if this is the case will the image pass to the next step in the workflow. If it is not the workflow will abort and an error message will be generated.
 
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/31aed7e3-02ec-4152-9af2-22f8943ab2ff)
+
+Node13: SDXLAspectRatioDec
+
+This node is similar to many currently available but includes the decimal value for the aspect ratio which I find quite helpful.
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/f2689c58-c536-46f4-acda-a8f143e23894)
