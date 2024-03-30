@@ -92,4 +92,4 @@ This node is similar to OptimalCrop but focusses on zooming into the image rathe
 
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/17faf78d-21fb-4d7f-a34a-8dd8b928770c)
 
-Firstly the aspect ratio is set to 2:3 via OptimalCrop and then the zoom factor is set to 1.5 indicating a 50% zoom
+Firstly the aspect ratio is set to 2:3 via OptimalCrop and then the zoom factor is set to 1.5 indicating a 50% zoom. The y offset is adjusted to ensure the head of the statue is included in the frame.
