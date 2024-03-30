@@ -36,7 +36,7 @@ Node 6: UrbanColours
 
 This node works in the same way to Node 5 but with colours found in man made environments
 
-Node 7:OptimalCrop (Workflow available in the workflow folder)
+Node 7:OptimalCrop
 
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/3b88923b-ad3d-48cf-92b5-b178e7dd78b1)
 
