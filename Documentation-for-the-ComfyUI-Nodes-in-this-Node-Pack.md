@@ -38,9 +38,9 @@ This node works in the same way to Node 5 but with colours found in man made env
 
 Node 7:OptimalCrop (Workflow available in the workflow folder)
 
-![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/8777c63c-ebeb-485e-91e9-2157f442035e)
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/4a4b4609-9abb-4e6a-8af5-940bd1da7c85)
 
-This node supports to calculate the maximum image size for the purpose of cropping that fits into another image whilst adhering to the target aspect ratio. In the example shown I have a 4K desktop background image (3840x2194) and want to crop it to ratio of 3/4 (0.75). What are the dimensions of that image for passing to the Crop image node? By changing the aspect ratio (brown node) and tweaking the x and y offsets (purple nodes) the desired final image can be cropped. The Optimal Crop node also allows the rounding value to be adjusted to ensure the dimensions of the final image are divisible by this amount.
+This node supports to calculate the maximum image size for the purpose of cropping that fits into another image whilst adhering to the target aspect ratio. In the example shown I have a 4K desktop background image (3840x2194) and want to crop it to ratio of 1:1 (1.00). What are the dimensions of that image for passing to the Crop image node? By changing the aspect ratio (brown node) and tweaking the x and y offsets (purple nodes) the desired final image can be cropped. The Optimal Crop node also allows the rounding value to be adjusted to ensure the dimensions of the final image are divisible by this amount.
 
 Node 8: seveninabox
 
