@@ -84,4 +84,4 @@ Node13: SDXLAspectRatioDec
 
 This node is similar to many currently available but includes the decimal value for the aspect ratio which I find quite helpful.
 
-![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/f2689c58-c536-46f4-acda-a8f143e23894)
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/7144feea-c6a9-4bba-be09-d2459c08e4f5)
