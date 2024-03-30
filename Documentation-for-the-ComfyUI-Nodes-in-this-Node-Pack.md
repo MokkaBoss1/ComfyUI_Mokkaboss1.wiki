@@ -85,3 +85,11 @@ Node13: SDXLAspectRatioDec
 This node is similar to many currently available but includes the decimal value for the aspect ratio which I find quite helpful.
 
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/7144feea-c6a9-4bba-be09-d2459c08e4f5)
+
+Node14: ZoomCrop
+
+This node is similar to OptimalCrop but focusses on zooming into the image rather than changing the aspect ratio. Both nodes can be used in sequence if you want to change both the aspect ratio and the zoom. see the example below 👍 
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/17faf78d-21fb-4d7f-a34a-8dd8b928770c)
+
+Firstly the aspect ratio is set to 2:3 via OptimalCrop and then the zoom factor is set to 1.5 indicating a 50% zoom
