@@ -42,7 +42,7 @@ Node 7:OptimalCrop
 
 This node supports to calculate the maximum image size for the purpose of cropping that fits into another image whilst adhering to the target aspect ratio. In the example shown I have a 4K desktop background image (3840x2194) and want to crop it to ratio of 3:4. What are the dimensions of that image for passing to the Crop image node? By changing the aspect ratio and tweaking the x and y offsets, the desired final image can be cropped. The Optimal Crop node also allows the rounding value to be adjusted to ensure the dimensions of the final image are divisible by this amount. The node will automatically centre the crop around the middle of the image - so the offsets maintained will be relative to this point.
 
-Node 8: seveninabox
+Node 8: seveninabox (deprecated) see Node 16
 
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/a7bfb5c4-319b-4dd0-bea1-698461f62209)
 
@@ -101,3 +101,26 @@ Node15: IntFloatDict
 This simple node takes an integer, looks up the integer in a dictionary (created based on a multi-line text field) and returns the value from the dictionary as a float. A practical example of how this can be used is included below (workflow available in the workflow folder) 
 
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/a7a5aa38-7dc4-410a-853f-18b7f8a4399d)
+
+Node 16: WorkflowSettings
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/5b71de58-cc06-4694-ad55-ba71413b3f52)
+
+This is replacement for node 8 "seveninabox". Now it is nolonger needed to modify a python file to set the model settings. This can be done directly in comfy. 
+
+The data structure to be updated in the multiline text is as follows:
+
+0,devlishphotorealism_sdxl15.safetensors,30,4.0,dpmpp_2m_sde,karras
+1,sdxlUnstableDiffusers_v8HEAVENSWRATH.safetensors,30,4.0,dpmpp_2m_sde,karras
+2,lovexlAllInOneMega_v20.safetensors,30,4.0,dpmpp_2m_sde,karras
+3,juggernautXL_v9Rdphoto2Lightning.safetensors,5,1.5,dpmpp_sde,karras
+4,dreamshaperXL_v21TurboDPMSDE.safetensors,6,2.0,dpmpp_sde,karras
+5,devlish LoveXL 050.safetensors,30,4.0,dpmpp_2m_sde,karras
+6,sdxlUnstableDiffusers_v11.safetensors,30,4.0,dpmpp_2m_sde,karras
+7,DEVLISH LIGHTNING.safetensors,5,1.5,dpmpp_sde,karras
+8,sdxlUnstableDiffusers_nihilmania.safetensors,30,4.0,dpmpp_2m_sde,karras
+9,realvisxlV40_v40Bakedvae.safetensors,30,4.0,dpmpp_2m,karras
+10,realvisxlV40_v40LightningBakedvae.safetensors,5,1.5,dpmpp_sde,karras
+11,juggernautXL_v8Rundiffusion.safetensors,30,4.0,dpmpp_2m,karras
+
+i.e. a simple comma separated list. If the model selected in the model selection node is not present in the multiline text field then the first line will be assumed.
