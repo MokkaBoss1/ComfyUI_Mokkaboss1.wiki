@@ -123,4 +123,4 @@ The data structure to be updated in the multiline text is as follows:
 10,realvisxlV40_v40LightningBakedvae.safetensors,5,1.5,dpmpp_sde,karras
 11,juggernautXL_v8Rundiffusion.safetensors,30,4.0,dpmpp_2m,karras
 
-i.e. a simple comma separated list. If the model selected in the model selection node is not present in the multiline text field then the first line will be assumed.
+i.e. a simple comma separated list. If the model selected in the model selection node is not present in the multiline text field then the first line will be assumed. Once you have maintained your settings once mark the node, then click in an empty space and save the single node with the maintained data as a template (via the context menu [right mouse click]. This safguards having to update this somewhat tedious list each time a new workflow is created. The template can be retreived by clicking in an empty space and select load template also via the context menu.
