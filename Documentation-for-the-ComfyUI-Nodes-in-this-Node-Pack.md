@@ -124,3 +124,9 @@ The data structure to be updated in the multiline text is as follows:
 11,juggernautXL_v8Rundiffusion.safetensors,30,4.0,dpmpp_2m,karras
 
 i.e. a simple comma separated list. If the model selected in the model selection node is not present in the multiline text field then the first line will be assumed. Once you have maintained your settings once mark the node, then click in an empty space and save the single node with the maintained data as a template (via the context menu [right mouse click]. This safeguards having to update this somewhat tedious list each time a new workflow is created. The template can be retrieved by clicking in an empty space and select load template also via the context menu.
+
+Node 17: IntStringDict
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/9e9454b8-44d3-4999-8c6c-591596e0e8b4)
+
+like Node 15 but outputs strings rather than floats
