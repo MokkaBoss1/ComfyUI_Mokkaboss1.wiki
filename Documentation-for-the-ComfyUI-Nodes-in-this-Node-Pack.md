@@ -127,6 +127,6 @@ i.e. a simple comma separated list. If the model selected in the model selection
 
 Node 17: IntStringDict
 
-![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/9e9454b8-44d3-4999-8c6c-591596e0e8b4)
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/dffa8fc7-3cf1-4930-a0e2-76685b5b5529)
 
 like Node 15 but outputs strings rather than floats
