@@ -130,3 +130,9 @@ Node 17: IntStringDict
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/dffa8fc7-3cf1-4930-a0e2-76685b5b5529)
 
 like Node 15 but outputs strings rather than floats
+
+Nodes 18,19,20,21: ConnectImage, ConnectInteger, ConnectFloat, ConnectString
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/f598c2ef-7253-49ac-a699-63e6063e3f9c)
+
+This is a variant of the reroute nodes. Why create a new node? I was creating a template and my first node in the template was the reroute. As this is a generic node that supports all data types, it seems when loading the template comfy got confused about which type it should be and some of the noodles were changed. So I thought I'll create a new version for each type separately and also include a text field to support documentation purposes for example can be used to doucment how to use the template.
