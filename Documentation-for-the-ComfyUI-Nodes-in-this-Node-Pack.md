@@ -131,8 +131,15 @@ Node 17: IntStringDict
 
 like Node 15 but outputs strings rather than floats
 
-Nodes 18,19,20,21: ConnectImage, ConnectInteger, ConnectFloat, ConnectString
+Nodes 18,19,20,21,22: ConnectImage, ConnectInteger, ConnectFloat, ConnectString, ConnectLatent
 
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/f598c2ef-7253-49ac-a699-63e6063e3f9c)
 
 This is a variant of the reroute nodes. Why create a new node? I was creating a template and my first node in the template was the reroute. As this is a generic node that supports all data types, it seems when loading the template comfy got confused about which type it should be and some of the noodles were changed. So I thought I'll create a new version for each type separately and also include a text field to support documentation purposes for example can be used to doucment how to use the template. Of course you can also collapse these nodes and they look like a regular reroute node. Bear in mind when you add the node to a workflow you'll need to convert the i_#### to an input (I have not yet worked out how to set that per default) 
+
+Node 23: TimeStamp
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/228ab901-8ed2-48c7-abc9-37372fcb388a)
+
+kudos to jamesWalker55 for this one and his datetime node. Unfortunately it seemed to be creating some error messages so I created one similar with a slightly adjusted format.
+
