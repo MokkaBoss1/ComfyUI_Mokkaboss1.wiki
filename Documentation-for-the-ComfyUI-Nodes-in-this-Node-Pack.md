@@ -143,3 +143,10 @@ Node 23: TimeStamp
 
 kudos to jamesWalker55 for this one and his datetime node. Unfortunately it seemed to be creating some error messages so I created one similar with a slightly adjusted format.
 
+Node 24: SaveWithMetaData
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/c8c922b8-855c-43b5-8fe2-b5174a1c13db)
+
+I can't really take the credit for this one as it is 99% down to https://github.com/giriss/comfy-image-saver 
+
+I used his node a lot but was frustrated that it took on my machine about 20s to save an image. After debugging I localized the root cause of the delay. The line which reads the modelhash was consuming all the time. This was suitably commented out and more or less any reference to modelhash removed from the node. It now runs within a couple of seconds which is a massive improvement.
