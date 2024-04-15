@@ -150,3 +150,10 @@ Node 24: SaveWithMetaData
 I can't really take the credit for this one as it is 99% down to https://github.com/giriss/comfy-image-saver 
 
 I used his node a lot but was frustrated that it took on my machine about 20s to save an image. After debugging I localized the root cause of the delay. The line which reads the modelhash was consuming all the time. This was suitably commented out and more or less any reference to modelhash removed from the node. It now runs within a couple of seconds which is a massive improvement.
+
+NOdes 25,26: Colours, TricolorComposition
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/443782f9-e1ba-4030-997b-f7434446d521)
+
+
+I made a new selection of colours and incorporated them into this node - I will set the other two mentioned earlier (urbancolours, nature colours to deprecated)
