@@ -24,13 +24,13 @@ Node4: LandscapeBackgrounds
 
 This node works in the same way as Node3 just for outdoor images.
 
-Node5: NatureColours
+Node5: NatureColours (deprecated)
 
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/1ac8b20c-416c-4076-98c4-3c1ed2f39bbc)
 
 This node provides the hex colour code for colours that are commonly present in nature.
 
-Node 6: UrbanColours
+Node 6: UrbanColours (deprecated)
 
 ![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/505c2613-0a8d-452a-9fad-236e7830e2c9)
 
@@ -157,3 +157,5 @@ NOdes 25,26: Colours, TricolorComposition
 
 
 I made a new selection of colours and incorporated them into this node - I will set the other two mentioned earlier (urbancolours, nature colours to deprecated)
+
+The TricolorComposition node allows the easy composition of backgrounds based on black, grey and white templates (found in the TricolorComposition folder as part of the repository). You can also create your own if you like. The threshold likely does not need to be changed. This only helps to classify pixels that are nearly white or nearly black correctly.
