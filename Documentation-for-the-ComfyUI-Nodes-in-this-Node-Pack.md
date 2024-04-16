@@ -159,3 +159,9 @@ NOdes 25,26: Colours, TricolorComposition
 I made a new selection of colours and incorporated them into this node - I will set the other two mentioned earlier (urbancolours, nature colours to deprecated)
 
 The TricolorComposition node allows the easy composition of backgrounds based on black, grey and white templates (found in the TricolorComposition folder as part of the repository). You can also create your own if you like. The threshold likely does not need to be changed. This only helps to classify pixels that are nearly white or nearly black correctly.
+
+Node 28: EmbeddingLoader
+
+![Screenshot 2024-04-16 170941](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/26bafc3c-27bc-4f50-8689-c56167af3742)
+
+ability to maintain a list of downloaded embeddings and their keywords and pull them into the text prompt for further processing.
