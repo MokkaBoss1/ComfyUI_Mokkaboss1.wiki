@@ -160,6 +160,13 @@ I made a new selection of colours and incorporated them into this node - I will 
 
 The TricolorComposition node allows the easy composition of backgrounds based on black, grey and white templates (found in the TricolorComposition folder as part of the repository). You can also create your own if you like. The threshold likely does not need to be changed. This only helps to classify pixels that are nearly white or nearly black correctly.
 
+Node 27: HSL
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/8c7a3d64-005a-43e4-a6a0-e50c697b6c94)
+
+Promise this will be the last colour selector node. I wanted the flexibility of the Hue, Saturation, Luminosity sliders I know and love from various graphics programs. This node delivers hex codes that can feed various other nodes.
+
+
 Node 28: EmbeddingLoader
 
 ![Screenshot 2024-04-16 170941](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/26bafc3c-27bc-4f50-8689-c56167af3742)
