@@ -166,6 +166,11 @@ Node 27: HueSatLum
 
 Promise this will be the last colour selector node. I wanted the flexibility of the Hue, Saturation, Luminosity sliders I know and love from various graphics programs. This node delivers hex codes that can feed various other nodes.
 
+update: 18th April - I added a preview color box to this node
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/b00d066a-1b8c-4de0-9369-1d3bfa7919d0)
+
+
 
 Node 28: EmbeddingLoader
 
