@@ -177,3 +177,9 @@ Node 28: EmbeddingLoader
 ![Screenshot 2024-04-16 170941](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/26bafc3c-27bc-4f50-8689-c56167af3742)
 
 ability to maintain a list of downloaded embeddings and their keywords and pull them into the text prompt for further processing.
+
+Node 29: ImageDimensions
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/0ed1fdfa-00c7-42ea-9d3c-6ee289d02722)
+
+adding aspect ratio and megapixel count to the get Image Size node.
