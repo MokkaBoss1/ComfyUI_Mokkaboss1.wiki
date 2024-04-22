@@ -189,3 +189,8 @@ Node 30: IntEvaluate
 some of you will be familiar with the Evaluate Integers Node from the Efficiency nodes suite. However I've had a few problems with this one dur to the dependency on importing simpleeval. So to avoid any future issues on this front I created my own version. If you want me to add any new formulae considering a,b and c let me know.
 
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/2d95c898-93fe-4a90-a8e5-9ba55fadb8f7)
+
+Node 31: 
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/07db915b-6443-474a-aef6-098023569ff8)
+
