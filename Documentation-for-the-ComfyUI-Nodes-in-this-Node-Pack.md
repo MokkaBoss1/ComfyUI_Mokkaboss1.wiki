@@ -183,3 +183,7 @@ Node 29: ImageDimensions
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/0ed1fdfa-00c7-42ea-9d3c-6ee289d02722)
 
 adding aspect ratio and megapixel count to the get Image Size node.
+
+Node 30: 
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/2d95c898-93fe-4a90-a8e5-9ba55fadb8f7)
