@@ -190,7 +190,9 @@ some of you will be familiar with the Evaluate Integers Node from the Efficiency
 
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/2d95c898-93fe-4a90-a8e5-9ba55fadb8f7)
 
-Node 31: 
+Node 31: ImageResizeLong
+
+This node helps when you want to superimpose a subject onto a background. Often you want to calculate the optimal dimensions to resize the subject to fit into the background without changing the aspect ratio of the subject or the background.
 
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/07db915b-6443-474a-aef6-098023569ff8)
 
