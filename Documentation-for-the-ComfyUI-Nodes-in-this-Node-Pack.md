@@ -196,3 +196,8 @@ This node helps when you want to superimpose a subject onto a background. Often 
 
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/07db915b-6443-474a-aef6-098023569ff8)
 
+node 32: PhotomontageA
+
+![Screenshot 2024-04-23 204418](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/d566cb66-fc7e-4fd2-a8d7-52db0b3589eb)
+
+This node allows to create a photomontage of 8 pictures. Including 3 pictures in the first column, 2 in the second and 3 in the third. The images a are cropped and resized to fit into the grid which has a size determined by the 3 inputs (spacing, unit width and unit height). It was designed for spacing = 25 , unit_width = 1024 and unit_height = 1024 but you can change this as you need.
