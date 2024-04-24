@@ -206,3 +206,8 @@ node 33: PhotomontageB
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/63dd2404-76f9-41ff-90f2-2d4969c7d5a8)
 
 similar design to PhotomontageA but with a different grid design.
+
+node 34: PhotomontageC
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/2a4b3f9f-6694-447d-a8c9-a8964b52eb05)
+
+similar design to PhotomontageA but with a different grid design.
