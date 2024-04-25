@@ -211,3 +211,10 @@ node 34: PhotomontageC
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/2a4b3f9f-6694-447d-a8c9-a8964b52eb05)
 
 similar design to PhotomontageA but with a different grid design.
+
+node 35: Post Sampler Crop
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/28a48c65-07db-4f52-af29-a74d11a75f7b)
+
+
+this image allows a more precise crop by any aspect ratio (not bound by the SDXL standard supported ones) with the assmption the node is used after the ksampler has been used. Also it incorporates Lanczos upscaling to reach a target number of megapixels
