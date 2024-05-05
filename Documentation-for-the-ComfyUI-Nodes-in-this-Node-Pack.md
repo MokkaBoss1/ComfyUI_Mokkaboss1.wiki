@@ -66,13 +66,12 @@ Node 10: X_In_a_Suit
 
 This node works in the same manner to nodes 3,4 and 9 and helps to generate text for fashion choices around 'male' clothing.
 
-Node 11: WrapText (Workflow available in the workflow folder)
+Node 11: WrapText 
 
-I appreciate the screenshot will be difficult to read due to the size of the workflow. I have included it in the workflow folder
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/879ae495-7149-4280-af08-f6d4b8664411)
 
-![image](https://github.com/MokkaBoss1/ComfyUI-Mokkaboss1/assets/136205220/6f2722f4-8a11-480c-b13c-33b1e98a7ee3)
+this node is a simple word wrap node - I use it together with the comfyroll node CR Overlay Text node
 
-This node allows you to use the Comfyroll Overlay Text node in an extended fashion. With the exising node. You can't print on multiple lines and there is no word wrap feature. I have added this all be it with quite a few nodes as per the screenshot. To use this word wrap feature you have the ability to define how many characters of text as a maximum will fit on one line. This assumes each character has the same width (which is a simplification I know but easier to program :-)) Each line truncates at the end of the last full word that fits on the line in questions. I allowed for 7 lines in the node. 
 
 Node12: AspectRatioCondition
 
