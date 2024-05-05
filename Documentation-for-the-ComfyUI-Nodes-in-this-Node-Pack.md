@@ -218,3 +218,9 @@ node 35: Post Sampler Crop
 
 
 this image allows a more precise crop by any aspect ratio (not bound by the SDXL standard supported ones) with the assmption the node is used after the ksampler has been used. Also it incorporates Lanczos upscaling to reach a target number of megapixels
+
+node 36: Overlay
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/88c5592e-a0b4-4279-9496-c01f53bbc78c)
+
+This is pretty much the old Overlay node from the Efficiency pack (which now no longer seems to exist). I had a copy still and as I use it regularly I didn't want it to be dispanded. Only change I made is to reduce the positioning x-offset and y-offset step from 10 pixels down to 1 for more precise overlays.
