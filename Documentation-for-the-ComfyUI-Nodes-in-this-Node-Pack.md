@@ -252,3 +252,13 @@ node40: SearchReplace
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/05641cde-682e-4427-b111-a47070ec4fc1)
 
 not too much to say about this one either...
+
+Node41: SavePrompt
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/e49b13c4-4421-4eb6-aa46-aaeb769db0df)
+
+This saves a textfile with generation data including prompts and other data items shown in the screenshot. It will create a path as shown below:
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/f40886d6-63e4-4f1f-b58c-acc4038d6019)
+
+
