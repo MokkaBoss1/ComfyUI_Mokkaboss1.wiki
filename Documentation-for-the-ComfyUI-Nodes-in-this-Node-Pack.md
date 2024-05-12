@@ -240,3 +240,9 @@ node 38: FuseImages, FuseImages2
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/505a0a80-089c-4d5f-bba8-60db177819a3)
 
 These nodes allow you to join images together. Fairly self explanatory I think.
+
+node39: StringJoin
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/6684d9ad-3dac-4122-92ff-d8d5f335b068)
+
+The first 2 strings are required the rest optional. You may want to change from widget to input if you want to use the rest of the inputs
