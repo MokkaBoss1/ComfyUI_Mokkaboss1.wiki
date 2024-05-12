@@ -234,3 +234,9 @@ pretty straight forward node:
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/ed52d9bc-cf22-4eb8-b30d-d4377ef4c19b)
 
 The hue varies from 0 to 360. A hue shift of 180 selects an opposite colour on the colour wheel.
+
+node 38: FuseImages, FuseImages2
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/505a0a80-089c-4d5f-bba8-60db177819a3)
+
+These nodes allow you to join images together. Fairly self explanatory I think.
