@@ -226,3 +226,11 @@ node 36: Overlay
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/88c5592e-a0b4-4279-9496-c01f53bbc78c)
 
 This is pretty much the old Overlay node from the Efficiency pack (which now no longer seems to exist). I had a copy still and as I use it regularly I didn't want it to be dispanded. Only change I made is to reduce the positioning x-offset and y-offset step from 10 pixels down to 1 for more precise overlays.
+
+node37: HueShift
+
+pretty straight forward node:
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/ed52d9bc-cf22-4eb8-b30d-d4377ef4c19b)
+
+The hue varies from 0 to 360. A hue shift of 180 selects an opposite colour on the colour wheel.
