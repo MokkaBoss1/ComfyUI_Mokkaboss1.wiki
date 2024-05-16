@@ -279,3 +279,9 @@ Node 45 PromptSwitcher
 
 This node allows you switch easily between 2 sets of positive and negative prompts
 
+Node 46 Json Search
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/f580f64b-ed5a-454a-ab19-b489f042f79b)
+
+
+This node allows you to search the .json file used in the previous nodes to find prompts with certain key words. you can use multiple key words separated by a comma and then provide a cutoff integer in terms of the maximum number of results you want to see.
