@@ -273,3 +273,9 @@ Node 44 PresetLoad
 
 This node allows you to load the prompts back into comfy from the .json used in presetsave.
 
+Node 45 PromptSwitcher
+
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/0b55465f-cfd5-459a-a4a0-0c45c385b365)
+
+This node allows you switch easily between 2 sets of positive and negative prompts
+
