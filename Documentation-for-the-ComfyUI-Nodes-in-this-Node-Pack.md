@@ -261,4 +261,8 @@ This saves a textfile with generation data including prompts and other data item
 
 ![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/f40886d6-63e4-4f1f-b58c-acc4038d6019)
 
+Nodes 42,43 PresetSave, RandomString
 
+![image](https://github.com/MokkaBoss1/ComfyUI_Mokkaboss1/assets/136205220/9aeab5b0-8ddf-4ca6-b21d-c2dd4057a527)
+
+ok so I'm linking these 2 together as I use them together. Starting with RandomString - there are various options included to generate random strings for filenames or unique identifiers. I tend to use random ascii and number with 4 digits this gives millions of unique strings with only 4 digits. The second node adds to a .json file which can be used to collect all your prompts that you make and together with the previous node can assign an identifier which can be used to load the prompts back into Comfyui with the next node I will describe.
